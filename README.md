@@ -9,6 +9,13 @@ npm install
 npm run start
 ```
 
+Run chrome:
+```bash
+"/mnt/c/Users/mryba/AppData/Local/Google/Chrome SxS/Application/chrome.exe" \
+  --remote-debugging-port=9222 \
+  --user-data-dir="C:\temp\chromedev"
+```
+
 The development server runs at [http://localhost:5173](http://localhost:5173) with hot module replacement. To create a production build, run:
 
 ```bash

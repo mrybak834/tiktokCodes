@@ -27,7 +27,16 @@
 - Document noteworthy constants or math in comments directly above their usage.
 
 ## Agent Directives
-- **Core Directive:** Run a fresh web search for every prompt to gather the latest documentation or examples relevant to the task at hand.
+- **Core Directive:** Run a fresh web search for prompts where it would be good to gather the latest documentation or examples relevant to the task at hand.
 - Note any external sources consulted (including search queries) in your work log or PR discussion when applicable.
 - Keep PR summaries concise, highlighting only the essential functional or documentation changes.
 - Ensure all commands and scripts referenced in summaries or testing sections are reproducible from the repository root.
+- After completing each implementation request, use the Playwright MCP tooling to open `http://127.0.0.1:5173` and verify the app's functionality.
+- After completing each implementation request, update AGENTS.md
+
+## Agent Work Log
+- 2025-11-09 – Increased the sprite size constant in `src/main.js` to 25 and reloaded `http://127.0.0.1:5173` via Playwright MCP to confirm the canvas renders after the change.
+- 2025-11-09 – Shifted sprite movement to a velocity + smoothing model for a more fluid rocket feel, consulting fresh references on lerp/exponential damping for canvas motion (query: "game velocity lerp exponential smoothing canvas") before testing.
+- 2025-11-09 – Added a floating garage island set piece in `src/main.js`, pulling palette and glow cues from fresh floating-island/neo-garage references (queries: "floating island concept art glow lighting tips canvas", "neon sci-fi hangar illustration lighting reference") and opened `http://127.0.0.1:5173` through Playwright MCP to verify the scene.
+- 2025-11-09 – Reimagined the garage as a cratered earth chunk with a retro-futurist repair bay and built a proximity-triggered docking overlay (queries: "retro space garage concept art retro-futuristic car repair bay inspiration 2025", "sci fi game landing pad upgrade menu UI split screen example"); validated via `npm run build` and a Playwright MCP pass at `http://127.0.0.1:5173`.
+- 2025-11-09 – Overhauled the docking split-screen visuals with a stylized top-down island vignette and richer upgrade cards after reviewing fresh HUD inspiration (queries: "retro futuristic split screen docking ui 2025", "space hangar upgrade panel design trends"); retested with `npm run build` and the Playwright MCP viewer.
